@@ -1,5 +1,5 @@
-# Nota
-**Nota** is a minimal, easy-to-use text format system made to help other programmers with file handling and data saving.
+# PyNota
+Is a wrapper of **Nota** a minimal, easy-to-use text format system made to help other programmers with file handling and data saving.
 
 ## Basic Format
 This is a basic **Nota** file that holds the value `"Hello World!"` under the key `"message"`.
