@@ -1,0 +1,10 @@
+.DS_Store
+.vscode
+build
+.clang-format
+test
+Makefile
+makefile
+example_load
+example_write
+app

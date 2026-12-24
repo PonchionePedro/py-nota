@@ -1,0 +1,2 @@
+recursive-include src/pynota/nota/include *.h
+recursive-include src/pynota/nota/src *.c

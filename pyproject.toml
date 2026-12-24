@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "cffi>=1.15.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pynota"
+version = "1.0.0"
+description = "Symple JSON-like text format."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["cffi>=1.15.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pynota = ["py.typed", "*.pyi", "nota/include/*.h", "nota/src/*.c"]
